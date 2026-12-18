@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de privacidad · LRN</title>
+<meta name="description" content="Qué datos usa LRN, de dónde salen, para qué los usamos, con quién los compartimos, cuánto tiempo los guardamos y cómo ejercer tus derechos según la Ley 25.326 de Argentina.">
+<meta name="theme-color" content="#141210">
+<link rel="canonical" href="https://lrn.com.ar/2026-11-24_Web_Privacidad_v13.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LRN">
+<meta property="og:locale" content="es_AR">
+<meta property="og:url" content="https://lrn.com.ar/2026-11-24_Web_Privacidad_v13.html">
+<meta property="og:title" content="Política de privacidad · LRN">
+<meta property="og:description" content="Qué datos usa LRN, para qué, con quién los compartimos y cómo ejercer tus derechos.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141210'/%3E%3Crect x='12' y='14' width='4' height='36' fill='%23B38F6F'/%3E%3Crect x='16' y='46' width='16' height='4' fill='%23B38F6F'/%3E%3Crect x='42' y='14' width='4' height='36' fill='%23710014'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#141210;--surf:#1B1917;--surf-2:#282521;--line:#23201C;--line-2:#34302B;
+  --ink:#F7F2E5;--ink-2:#C2BDAE;--ink-3:#8F8A7E;
+  --sand:#B38F6F;--sand-ink:#C9A582;--crimson:#710014;
+  --e:cubic-bezier(.2,.7,.2,1);
+  --display:"Lora",Georgia,serif;
+  --serif:"Source Serif 4",Georgia,serif;
+  --mono:"Space Mono",ui-monospace,monospace;
+  --t-h1:clamp(36px,5vw,56px);--t-h2:clamp(24px,2.8vw,30px);--t-body:17px;--t-mono:13px;
+  --r:6px;--w:960px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink-2);font:400 var(--t-body)/1.7 var(--serif);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,blockquote{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:1px solid var(--sand);outline-offset:3px}
+::selection{background:var(--sand);color:var(--bg)}
+.skip{position:absolute;left:16px;top:-40px;font:var(--t-mono) var(--mono);color:var(--ink);background:var(--surf);padding:8px 12px;z-index:9}
+.skip:focus{top:12px}
+.w{max-width:var(--w);margin:0 auto;padding:0 24px}
+.u{text-decoration:underline 1px transparent;text-underline-offset:4px;transition:text-decoration-color .2s}
+.u:hover{text-decoration-color:var(--sand)}
+
+/* Nav (igual que v10) */
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .w{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{display:inline-flex;align-items:center;gap:7px;font:700 15px/1 var(--mono);letter-spacing:.06em;color:var(--ink);text-decoration:none}
+.logo i{width:6px;height:6px;background:var(--crimson);transition:background .3s,transform .4s var(--e)}
+.logo:hover i{background:var(--sand);transform:scale(1.6)}
+.nav ul{display:flex;gap:24px;font:400 var(--t-mono)/1 var(--mono)}
+.nav a{position:relative;color:var(--ink-2);text-decoration:none}
+.nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:1px;background:var(--sand);transform:scaleX(0);transform-origin:100% 50%;transition:transform .35s var(--e)}
+.nav ul a:hover::after{transform:scaleX(1);transform-origin:0 50%}
+.nav a:hover{color:var(--ink)}
+
+/* Cabecera de la página */
+.top{padding:72px 0 48px;border-bottom:1px solid var(--line)}
+.tag{font:400 var(--t-mono)/1.4 var(--mono);color:var(--ink-3);letter-spacing:.02em}
+.tag b{font-weight:400;color:var(--sand-ink);margin-right:8px}
+h1{font-family:var(--display);font-weight:500;color:var(--ink);letter-spacing:-.025em;line-height:1.12;font-size:var(--t-h1);margin-top:16px;max-width:18ch}
+.upd{margin-top:20px;font:400 var(--t-mono)/1.4 var(--mono);color:var(--ink-3)}
+.upd time{color:var(--ink-2)}
+
+/* Cuerpo: índice + texto */
+.doc{display:grid;grid-template-columns:230px minmax(0,1fr);gap:64px;padding-top:56px;padding-bottom:120px;align-items:start}
+.toc{position:sticky;top:80px;font:400 var(--t-mono)/1.4 var(--mono)}
+.toc summary{list-style:none;cursor:default;color:var(--ink-3);margin-bottom:12px}
+.toc summary::-webkit-details-marker{display:none}
+.toc li a{display:grid;grid-template-columns:26px 1fr;gap:4px;padding:6px 0;color:var(--ink-2);text-decoration:none;transition:color .2s}
+.toc li a span{color:var(--sand-ink)}
+.toc li a:hover{color:var(--ink)}
+.toc li a[aria-current="true"]{color:var(--ink)}
+
+.prose{max-width:66ch}
+.prose>.intro p{font-size:19px;color:var(--ink)}
+.prose section{padding-top:56px}
+.prose>.intro+section{padding-top:48px;margin-top:48px;border-top:1px solid var(--line)}
+.prose section+section{border-top:1px solid var(--line);margin-top:56px}
+h2{font-family:var(--display);font-weight:500;color:var(--ink);letter-spacing:-.02em;line-height:1.2;font-size:var(--t-h2);display:flex;gap:14px;align-items:baseline}
+h2 .n{font:400 var(--t-mono)/1 var(--mono);color:var(--sand-ink);letter-spacing:.02em;flex:none;min-width:2ch}
+h3{font:600 19px/1.35 var(--serif);color:var(--ink);margin-top:36px}
+.prose p,.prose ul,.prose ol,.prose blockquote,.tw{margin-top:16px}
+h2+p,h2+ul,h2+ol,h3+p,h3+ul{margin-top:20px}
+strong{color:var(--ink);font-weight:600}
+code{font:400 .86em var(--mono);color:var(--ink);background:var(--surf);padding:1px 6px;border-radius:3px}
+.prose ul>li{position:relative;padding-left:20px;margin-top:10px}
+.prose ul>li::before{content:"";position:absolute;left:2px;top:.78em;width:6px;height:1px;background:var(--sand)}
+.prose ul ul{margin-top:6px}
+.prose ol{counter-reset:o}
+.prose ol>li{counter-increment:o;position:relative;padding-left:32px;margin-top:10px}
+.prose ol>li::before{content:counter(o);position:absolute;left:0;top:.2em;font:400 var(--t-mono)/1.6 var(--mono);color:var(--sand-ink)}
+blockquote{border-left:2px solid var(--sand);padding:4px 0 4px 20px;font-size:15px;line-height:1.65;color:var(--ink-3)}
+blockquote p{margin:0!important}
+
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+th{font:400 12px/1.4 var(--mono);color:var(--ink-3);letter-spacing:.04em;text-align:left;padding:10px 16px 10px 0;border-bottom:1px solid var(--line-2)}
+td{padding:14px 16px 14px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{color:var(--ink)}
+
+footer{border-top:1px solid var(--line)}
+footer p{padding:24px 0 32px;font:400 12px/1.8 var(--mono);color:var(--ink-3)}
+footer a{text-decoration:none}
+
+@media (max-width:900px){
+  .doc{grid-template-columns:1fr;gap:32px;padding-top:32px}
+  .toc{position:static;background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:0 16px}
+  .toc summary{cursor:pointer;margin:0;padding:14px 0;color:var(--ink-2);display:flex;justify-content:space-between;min-height:44px}
+  .toc summary::after{content:"+";color:var(--sand-ink)}
+  .toc[open] summary::after{content:"–"}
+  .toc ol{padding-bottom:10px}
+  .toc li a{padding:10px 0}
+}
+@media (max-width:760px){
+  .w{padding-left:16px;padding-right:16px}
+  .nav ul{gap:14px;font-size:12px}
+  .top{padding:48px 0 32px}
+  :root{--t-body:16px}
+  .prose>.intro p{font-size:17px}
+  .prose section{padding-top:40px}
+  .prose section+section{margin-top:40px}
+  h2{gap:10px}
+  .tw{overflow:visible}
+  table,thead,tbody,tr,td{display:block}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  tr{padding:14px 0;border-bottom:1px solid var(--line)}
+  td{border:0;padding:3px 0}
+  td::before{content:attr(data-l);display:block;font:400 11px/1.6 var(--mono);color:var(--ink-3);letter-spacing:.04em}
+  footer p{line-height:2}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a href="#main" class="skip">Ir al contenido</a>
+
+<nav class="nav" aria-label="Principal">
+  <div class="w">
+    <a href="/" class="logo" aria-label="LRN, inicio">LRN<i aria-hidden="true"></i></a>
+    <ul>
+      <li><a href="/#servicios">Servicios</a></li>
+      <li><a href="/#precios">Precios</a></li>
+      <li><a href="/#evaluacion">Evaluación</a></li><li><a href="/#agenda">Agendar</a></li>
+      <li><a href="https://wa.me/5491130936305?text=Hola%2C%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20LRN" target="_blank" rel="noopener">WhatsApp</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+  <header class="top">
+    <div class="w">
+      <p class="tag"><b>Legal</b>Privacidad</p>
+      <h1>Política de privacidad</h1>
+      <p class="upd">Última actualización: <time datetime="2026-11-24">24 de noviembre de 2026</time></p>
+    </div>
+  </header>
+
+  <div class="w doc">
+    <details class="toc" id="toc" open>
+      <summary>Contenido</summary>
+      <ol><li><a href="#s1"><span>1</span>Quién es responsable de tus datos</a></li><li><a href="#s2"><span>2</span>Qué datos recolectamos y por qué canal</a></li><li><a href="#s3"><span>3</span>Para qué usamos tus datos</a></li><li><a href="#s4"><span>4</span>Base legal</a></li><li><a href="#s5"><span>5</span>Prospección: cómo te encontramos y cómo pedir la baja</a></li><li><a href="#s6"><span>6</span>Atención con agentes de IA en WhatsApp</a></li><li><a href="#s7"><span>7</span>CRM y herramientas de automatización</a></li><li><a href="#s8"><span>8</span>Proveedores y transferencias internacionales</a></li><li><a href="#s9"><span>9</span>Cuánto tiempo guardamos tus datos y cómo los borramos</a></li><li><a href="#s10"><span>10</span>Tus derechos y cómo ejercerlos</a></li><li><a href="#s11"><span>11</span>Seguridad</a></li><li><a href="#s12"><span>12</span>Cookies y analítica</a></li><li><a href="#s13"><span>13</span>Menores de edad</a></li><li><a href="#s14"><span>14</span>Cambios en esta política</a></li></ol>
+    </details>
+    <article class="prose">
+<div class="intro"><p>En esta página te contamos qué datos tuyos usa LRN, de dónde salen, para qué los usamos, con quién los compartimos, cuánto tiempo los guardamos y qué podés hacer con ellos. Se rige por la Ley 25.326 de Protección de los Datos Personales de Argentina y su decreto reglamentario 1558/2001.</p><p>Esta es la versión 13. Lo que cambió respecto de la anterior (24 de octubre de 2026) está resumido en la sección 14.</p></div>
+<section id="s1" aria-labelledby="h1">
+<h2 id="h1"><span class="n" aria-hidden="true">1</span>Quién es responsable de tus datos</h2>
+<p>LRN es una agencia argentina de automatización con IA para negocios: armamos automatizaciones con n8n, agentes de WhatsApp, CRMs y páginas web.</p>
+<div class="tw"><table><thead><tr><th scope="col">Dato</th><th scope="col">Valor</th></tr></thead><tbody><tr><td data-l="Dato">Responsable</td><td data-l="Valor">Tomás Segundo Laurnagaray, que opera con el nombre comercial LRN</td></tr><tr><td data-l="Dato">CUIT</td><td data-l="Valor">20-48592392-7</td></tr><tr><td data-l="Dato">Domicilio</td><td data-l="Valor">Paraguay 1278</td></tr><tr><td data-l="Dato">Contacto para datos personales (acceso, rectificación, supresión y baja)</td><td data-l="Valor">lrn.tomass@gmail.com</td></tr></tbody></table></div>
+<p>LRN es responsable de los datos que nos llegan por el sitio, por nuestro WhatsApp, por la prospección comercial y por la relación con nuestros clientes. Cuando armamos sistemas para otros negocios, el responsable de los datos de sus clientes es ese negocio y LRN los trata por cuenta de él (sección 7).</p>
+</section>
+<section id="s2" aria-labelledby="h2">
+<h2 id="h2"><span class="n" aria-hidden="true">2</span>Qué datos recolectamos y por qué canal</h2>
+<h3>En el sitio web</h3>
+<ul><li><strong>Evaluación del negocio.</strong> Las preguntas de la evaluación (rubro, cuántas personas son, en qué tareas se les va el tiempo, cuántas consultas reciben por semana, cómo hacen el seguimiento de clientes, en qué estado está su web y si el proceso está definido) y el plan que te recomienda se resuelven en tu propio navegador. No las guardamos ni las mandamos a ningún servidor. Si al final tocás el botón de WhatsApp, se abre un chat con el resultado escrito y vos decidís si lo mandás.</li><li><strong>Campo "¿Qué tarea se repite…?".</strong> Funciona igual: lo que escribís no se guarda en el sitio, se abre WhatsApp con ese texto y sale solo si vos lo enviás.</li><li><strong>Formularios.</strong> El sitio no tiene formularios que guarden datos.</li><li><strong>Dirección IP.</strong> El sitio carga tipografías de Google Fonts y, en la sección Agenda, el calendario de Cal.com, así que Google y Cal.com reciben tu IP y datos básicos de tu navegador (sección 12). El servicio donde está publicado el sitio registra tu IP en sus registros técnicos.</li></ul>
+<h3>Por WhatsApp</h3>
+<p>Cuando nos escribís al WhatsApp de LRN recibimos:</p>
+<ul><li>tu número de teléfono y el nombre de tu perfil de WhatsApp</li><li>el texto de tus mensajes</li><li>lo que nos cuentes de tu negocio (nombre, rubro, qué te gustaría automatizar)</li></ul>
+<p>Con eso, nuestro agente de IA arma una ficha de la conversación (sección 6) que incluye un resumen, el servicio que parece interesarte, el estado de la charla y la fecha del último mensaje.</p>
+<p>El agente solo lee texto. Si mandás un audio o una imagen, no los abre.</p>
+<h3>Al agendar una llamada</h3>
+<p>Podés agendar un diagnóstico desde la sección Agenda del sitio. La reserva se hace en Cal.com, que muestra su calendario dentro de nuestra página. Los datos que cargues ahí (por ejemplo, nombre y mail) los recibe Cal.com para gestionar el turno. Cal.com nos avisa de la reserva y la reunión queda en nuestro Google Calendar, que vemos desde Notion Calendar, con tu nombre, tu mail y el horario.</p>
+<h3>Prospección comercial</h3>
+<p>Buscamos negocios para ofrecerles nuestros servicios. Con Apify, una herramienta de extracción de datos, tomamos lo que cada negocio publica en su ficha de Google Maps: nombre, teléfono, dirección, ciudad, sitio web, calificación, cantidad de reseñas y categoría. Lo guardamos en Airtable con un link para escribirle por WhatsApp.</p>
+<p>Si te escribimos o te llamamos, guardamos también la fecha de cada contacto, si respondiste y una nota de la conversación. Cómo funciona esto y cómo pedir que no te contactemos más está en la sección 5.</p>
+<h3>Si sos cliente de LRN</h3>
+<ul><li><strong>Contrato.</strong> Lo firmás de forma electrónica (hoy con DocuSeal). Ahí cargás tu CUIT, domicilio, DNI y cargo, y nosotros tu nombre, empresa, mail, WhatsApp y los servicios contratados.</li><li><strong>Pago.</strong> El abono se cobra con una suscripción de Mercado Pago. Guardamos la fecha del último pago y del próximo vencimiento, y los datos para emitir la factura.</li><li><strong>Implementación.</strong> Para armar tus automatizaciones nos pasás accesos y credenciales de tus herramientas (por ejemplo WhatsApp Business, Google, tu CRM, Mercado Pago o ARCA) y los contenidos que vamos a usar. Te abrimos una carpeta en Google Drive para esos archivos.</li><li><strong>Soporte y reportes.</strong> Guardamos el historial de tus consultas y las métricas de tus automatizaciones.</li></ul>
+<h3>Datos sensibles</h3>
+<p>No te pedimos datos sensibles (salud, religión, opiniones políticas, origen étnico, vida sexual, afiliación sindical). Por favor no los mandes por el chat. Si llegan igual, los borramos.</p>
+</section>
+<section id="s3" aria-labelledby="h3">
+<h2 id="h3"><span class="n" aria-hidden="true">3</span>Para qué usamos tus datos</h2>
+<div class="tw"><table><thead><tr><th scope="col">Dato</th><th scope="col">Para qué</th></tr></thead><tbody><tr><td data-l="Dato">Texto que mandás por WhatsApp y resultado de la evaluación</td><td data-l="Para qué">Entender qué necesitás y responderte</td></tr><tr><td data-l="Dato">Número, nombre de perfil y resumen de la conversación</td><td data-l="Para qué">Seguir la charla donde la dejaste y decidir si te pasamos con una persona</td></tr><tr><td data-l="Dato">Servicio de interés, negocio y rubro</td><td data-l="Para qué">Proponerte lo que mejor encaja con tu caso</td></tr><tr><td data-l="Dato">Mail y fecha de la llamada agendada</td><td data-l="Para qué">Confirmarte la reunión y prepararla</td></tr><tr><td data-l="Dato">Datos públicos de Google Maps</td><td data-l="Para qué">Armar listas de negocios a los que les podemos ofrecer nuestros servicios y contactarlos por WhatsApp o por teléfono</td></tr><tr><td data-l="Dato">Número de quien pidió la baja</td><td data-l="Para qué">No volver a contactarlo</td></tr><tr><td data-l="Dato">Datos del contrato y del pago</td><td data-l="Para qué">Firmar el contrato, cobrar el abono y facturar</td></tr><tr><td data-l="Dato">Credenciales y contenidos de clientes</td><td data-l="Para qué">Implementar y mantener las automatizaciones que contrataste</td></tr><tr><td data-l="Dato">Consultas de soporte y métricas</td><td data-l="Para qué">Responderte y mostrarte cómo funcionan tus automatizaciones</td></tr></tbody></table></div>
+<p>No usamos tus datos para otra cosa que lo que dice esta tabla, y no los vendemos ni los alquilamos.</p>
+</section>
+<section id="s4" aria-labelledby="h4">
+<h2 id="h4"><span class="n" aria-hidden="true">4</span>Base legal</h2>
+<ul><li><strong>Tu consentimiento.</strong> Cuando nos escribís por WhatsApp o agendás una llamada, nos das tus datos de forma voluntaria para que te respondamos (art. 5 de la Ley 25.326). Podés retirar ese consentimiento cuando quieras (sección 10).</li><li><strong>El contrato.</strong> Si sos cliente, usamos tus datos y accesos porque los necesitamos para cumplir lo que acordamos (art. 5, inc. 2, ap. d de la Ley 25.326).</li><li><strong>Fuentes de acceso público, para la prospección.</strong> Los datos de negocios que tomamos de Google Maps los publicó el propio negocio. La ley permite tratar datos de fuentes de acceso público irrestricto sin pedir consentimiento (art. 5, inc. 2, ap. a) y usarlos con fines comerciales y publicitarios cuando figuran en documentos accesibles al público (art. 27, inc. 1). A cambio, tenés derecho a pedir en cualquier momento que te saquemos de la lista, sin costo (art. 27, inc. 3). Detalle en la sección 5.</li><li><strong>Obligaciones legales.</strong> Guardamos facturas y comprobantes porque lo exigen las normas contables e impositivas.</li></ul>
+</section>
+<section id="s5" aria-labelledby="h5">
+<h2 id="h5"><span class="n" aria-hidden="true">5</span>Prospección: cómo te encontramos y cómo pedir la baja</h2>
+<p>Si tenés un negocio y te contactamos sin que nos hayas escrito antes, tus datos salieron de tu ficha pública de Google Maps (sección 2). No compramos bases de datos ni usamos listas de terceros.</p>
+<ul><li><strong>Cómo te contactamos.</strong> Por WhatsApp o por teléfono, al número que publicaste para tu negocio. El primer mensaje dice quiénes somos, de dónde sacamos tu número y cómo pedir que no te escribamos más.</li><li><strong>Cómo pedir la baja.</strong> Respondé "BAJA" al mensaje, decilo en la llamada o escribinos al canal de la sección 10. No tenés que dar explicaciones.</li><li><strong>Qué hacemos cuando pedís la baja.</strong> Dentro de los 5 días hábiles borramos tus datos de la base de prospección y anotamos tu número en una lista de no contactar. Es lo único que guardamos, y solo para no volver a escribirte.</li></ul>
+<blockquote><p>El titular podrá en cualquier momento solicitar el retiro o bloqueo de su nombre de los bancos de datos a los que se refiere el artículo 27 de la Ley N° 25.326.</p></blockquote>
+</section>
+<section id="s6" aria-labelledby="h6">
+<h2 id="h6"><span class="n" aria-hidden="true">6</span>Atención con agentes de IA en WhatsApp</h2>
+<p><strong>Quién te responde.</strong> Cuando nos escribís, no te contesta una persona: te contesta un agente automático de LRN. Para entender tu mensaje y redactar la respuesta usa Claude, un modelo de IA de la empresa Anthropic.</p>
+<p><strong>Qué hace con la conversación.</strong></p>
+<ol><li>Busca tu número en nuestra base de leads (Notion). Si es la primera vez que escribís, crea tu ficha.</li><li>Le manda a Claude el nombre de tu perfil de WhatsApp, un resumen de la charla hasta ese momento y tu mensaje nuevo. No le manda tu número de teléfono.</li><li>Claude devuelve la respuesta, el servicio que parece interesarte, el nombre y el rubro de tu negocio si los mencionaste, y un resumen actualizado de la charla (hasta 600 caracteres).</li><li>El agente te manda la respuesta por WhatsApp y guarda en tu ficha el resumen, el servicio, el estado y la fecha del último mensaje.</li></ol>
+<p><strong>Cuándo interviene una persona.</strong> El agente le pasa la charla a una persona de LRN cuando:</p>
+<ul><li>querés agendar el diagnóstico, contratar o pedir una propuesta;</li><li>preguntás algo que el agente no sabe responder;</li><li>pedís hablar con una persona, o hay un reclamo o un tema delicado;</li><li>el modelo falla o devuelve algo raro: en ese caso el agente no improvisa, te lo pasa a una persona.</li></ul>
+<p>Cuando eso pasa, el agente se desactiva en tu chat, nos llega un aviso por WhatsApp con tu nombre, tu número, el motivo y el resumen, y te escribe una persona en el mismo chat.</p>
+<p>No te ponemos ningún puntaje y el agente no decide si te atendemos o no. Si querés hablar con una persona desde el primer mensaje, pedilo.</p>
+</section>
+<section id="s7" aria-labelledby="h7">
+<h2 id="h7"><span class="n" aria-hidden="true">7</span>CRM y herramientas de automatización</h2>
+<ul><li><strong>n8n.</strong> Las automatizaciones corren en n8n. Hoy corre en una instalación propia de LRN, en Argentina. Cuando pasemos a n8n Cloud (n8n GmbH, Alemania) lo actualizamos en esta página.</li><li><strong>WhatsApp.</strong> Usamos la API oficial de WhatsApp Business de Meta (Cloud API).</li><li><strong>Notion.</strong> Ahí está la base de leads de LRN ("LRN · Leads WhatsApp"). Por cada persona que nos escribe guarda: nombre de perfil, número, estado, servicio de interés, negocio y rubro (si los dijiste), resumen de la conversación, último mensaje y fecha del último contacto.</li><li><strong>Airtable.</strong> Ahí guardamos los negocios de la prospección comercial, con un link de WhatsApp para contactar a cada uno.</li><li><strong>LRN-OS.</strong> Nuestro CRM interno: notas de cada cuenta, contactos, conversaciones y etapa comercial. Son archivos que se sincronizan con Microsoft OneDrive.</li><li><strong>Gmail y Google Calendar.</strong> Para escribirte por mail, recibir avisos y guardar las reuniones agendadas.</li><li><strong>Credenciales de clientes.</strong> Las guardamos cifradas en el almacén de credenciales de n8n.</li><li><strong>Datos anteriores.</strong> Hasta el 24 de octubre de 2026 las conversaciones de WhatsApp se guardaban en hojas de Google Sheets. Si hablaste con nosotros antes de esa fecha, tu conversación puede estar ahí, y tiene el mismo plazo de conservación que las demás (sección 9).</li></ul>
+<h3>Automatizaciones y CRMs que hacemos para otros negocios</h3>
+<p>También armamos agentes de atención por WhatsApp y CRMs para nuestros clientes. Esos sistemas procesan datos de los clientes de cada negocio (número, nombre, mensajes y respuestas, y en el caso de los CRMs también mail, empresa, origen, presupuesto, plazo y puntaje) con n8n, Claude, la API oficial de WhatsApp de Meta y el CRM que corresponda:</p>
+<ul><li><strong>CRM Conectado (DeskcommCRM).</strong> Una instalación por cliente, en un servidor virtual (VPS) en la nube a nombre del cliente. Los datos quedan ahí.</li><li><strong>CRM Base.</strong> Una aplicación de escritorio que corre en la PC del cliente. Los datos quedan en esa PC, y las copias de seguridad en el OneDrive o el Drive del cliente. LRN no los recibe.</li><li><strong>CRM sobre plantilla con Supabase y Vercel.</strong> Cuando el cliente lo elige, la base de datos va en Supabase y la publicación en Vercel.</li></ul>
+<p>En esos sistemas el responsable de los datos es el negocio y LRN los trata por cuenta de él, como dice el art. 25 de la Ley 25.326: solo para lo que el negocio nos encarga, sin cederlos a nadie, y cuando termina el servicio se los devolvemos o los borramos (sección 9). Si hablaste con el WhatsApp de otro negocio, revisá su política de privacidad y pedile a él lo que necesites. Si nos escribís a nosotros, le pasamos tu pedido.</p>
+</section>
+<section id="s8" aria-labelledby="h8">
+<h2 id="h8"><span class="n" aria-hidden="true">8</span>Proveedores y transferencias internacionales</h2>
+<div class="tw"><table><thead><tr><th scope="col">Proveedor</th><th scope="col">Qué hace</th><th scope="col">Qué datos recibe</th><th scope="col">País</th></tr></thead><tbody><tr><td data-l="Proveedor">Meta (WhatsApp Cloud API)</td><td data-l="Qué hace">Transporta los mensajes</td><td data-l="Qué datos recibe">Número, nombre de perfil y mensajes</td><td data-l="País">Estados Unidos</td></tr><tr><td data-l="Proveedor">Anthropic (Claude)</td><td data-l="Qué hace">Entiende tu mensaje y redacta la respuesta</td><td data-l="Qué datos recibe">Nombre de perfil, resumen de la conversación y tu mensaje, sin tu número. De negocios prospectados y de clientes, lo que cada automatización necesita para su tarea</td><td data-l="País">Estados Unidos</td></tr><tr><td data-l="Proveedor">DeepSeek</td><td data-l="Qué hace">Procesa texto con IA en las automatizaciones y agentes de LRN</td><td data-l="Qué datos recibe">Lo que cada automatización necesita para su tarea (mensajes y contexto; sin número de teléfono en atención de WhatsApp)</td><td data-l="País">China</td></tr><tr><td data-l="Proveedor">OpenRouter</td><td data-l="Qué hace">Enruta y respalda modelos de IA cuando el proveedor principal falla o tarda</td><td data-l="Qué datos recibe">Lo que cada automatización necesita para su tarea (mismo alcance que el proveedor principal)</td><td data-l="País">Estados Unidos</td></tr><tr><td data-l="Proveedor">TypeSafe (Jev)</td><td data-l="Qué hace">Clasificación y evaluación automatizada con opciones cerradas en automatizaciones de LRN (no redacta respuestas)</td><td data-l="Qué datos recibe">Datos acotados necesarios para clasificar o puntuar el caso</td><td data-l="País">Fuera de Argentina</td></tr><tr><td data-l="Proveedor">Notion</td><td data-l="Qué hace">Guarda la base de leads de WhatsApp y nos muestra la agenda (Notion Calendar)</td><td data-l="Qué datos recibe">Los datos de tu ficha (sección 7); nombre, mail y horario de cada reunión</td><td data-l="País">Estados Unidos</td></tr><tr><td data-l="Proveedor">n8n</td><td data-l="Qué hace">Corre las automatizaciones</td><td data-l="Qué datos recibe">Todo lo que pasa por ellas. Hoy, instalación propia de LRN; con n8n Cloud, n8n GmbH</td><td data-l="País">Argentina hoy; Alemania con n8n Cloud</td></tr><tr><td data-l="Proveedor">Google (Drive, Gmail, Calendar, Sheets)</td><td data-l="Qué hace">Guarda los archivos de clientes, manda mails, guarda las reuniones y las hojas anteriores al 24 de octubre de 2026</td><td data-l="Qué datos recibe">Lo detallado en las secciones 2 y 7, los contenidos que nos pasás y el nombre, mail y horario de cada reunión</td><td data-l="País">Estados Unidos</td></tr><tr><td data-l="Proveedor">Google (Fonts)</td><td data-l="Qué hace">Sirve las tipografías del sitio</td><td data-l="Qué datos recibe">IP y datos del navegador</td><td data-l="País">Estados Unidos</td></tr><tr><td data-l="Proveedor">Cal.com</td><td data-l="Qué hace">Agenda las llamadas y muestra el calendario en el sitio</td><td data-l="Qué datos recibe">Lo que cargues al agendar; IP y datos del navegador al ver la agenda</td><td data-l="País">Estados Unidos</td></tr><tr><td data-l="Proveedor">Microsoft (OneDrive)</td><td data-l="Qué hace">Sincroniza nuestro CRM interno y archivos de trabajo</td><td data-l="Qué datos recibe">Notas de cuentas, contactos y conversaciones</td><td data-l="País">Estados Unidos</td></tr><tr><td data-l="Proveedor">Airtable</td><td data-l="Qué hace">Guarda la base de prospección</td><td data-l="Qué datos recibe">Datos públicos de negocios</td><td data-l="País">Estados Unidos</td></tr><tr><td data-l="Proveedor">Apify</td><td data-l="Qué hace">Extrae datos públicos de Google Maps</td><td data-l="Qué datos recibe">Datos públicos de negocios</td><td data-l="País">República Checa (Unión Europea)</td></tr><tr><td data-l="Proveedor">DocuSeal</td><td data-l="Qué hace">Firma electrónica de contratos</td><td data-l="Qué datos recibe">Nombre, empresa, mail, WhatsApp, CUIT, domicilio, DNI y cargo</td><td data-l="País">Fuera de Argentina</td></tr><tr><td data-l="Proveedor">Mercado Pago</td><td data-l="Qué hace">Cobra el abono</td><td data-l="Qué datos recibe">Datos de pago que cargás en Mercado Pago</td><td data-l="País">Argentina</td></tr><tr><td data-l="Proveedor">Supabase y Vercel</td><td data-l="Qué hace">Base de datos y publicación de los CRMs de clientes que van sobre esa plantilla</td><td data-l="Qué datos recibe">Datos de los clientes de ese negocio (sección 7)</td><td data-l="País">Estados Unidos</td></tr><tr><td data-l="Proveedor">Hosting del sitio</td><td data-l="Qué hace">Publica esta web</td><td data-l="Qué datos recibe">IP y datos del navegador</td><td data-l="País">Fuera de Argentina</td></tr></tbody></table></div>
+<h3>Transferencias internacionales</h3>
+<p>Varios de estos proveedores procesan los datos fuera de Argentina. La Ley 25.326 (art. 12) solo permite mandarlos a países con protección adecuada o con garantías equivalentes.</p>
+<ul><li><strong>Países con protección adecuada.</strong> La Unión Europea, donde están Apify y, con n8n Cloud, n8n, figura en la lista de la AAIP (Disposición 60/2016 y Resolución 34/2019). Esos envíos no necesitan nada más.</li><li><strong>Estados Unidos y otros países sin protección adecuada.</strong> Meta, Anthropic, OpenRouter, Notion, Google, Microsoft, Airtable, Cal.com, Supabase y Vercel están en Estados Unidos, y DeepSeek (China) y TypeSafe (Jev) están fuera de Argentina; ninguno de esos países figura en esa lista. Esos envíos se apoyan en dos cosas: los contratos de procesamiento de datos que cada proveedor ofrece a sus clientes, que lo obligan a proteger los datos, y tu consentimiento expreso, que nos das cuando nos escribís o agendás una llamada después de leer esta página (art. 12 del decreto 1558/2001).</li></ul>
+<p>Les pasamos a los proveedores solo los datos que necesitan para su tarea. Los datos que mandamos a Claude no se usan para entrenar modelos. Podés pedirnos la lista actualizada y una copia de las garantías por el canal de la sección 10.</p>
+</section>
+<section id="s9" aria-labelledby="h9">
+<h2 id="h9"><span class="n" aria-hidden="true">9</span>Cuánto tiempo guardamos tus datos y cómo los borramos</h2>
+<p>Guardamos cada dato mientras sirva para lo que te contamos en la sección 3. Cuando deja de servir, lo borramos, como manda el art. 4, inc. 7 de la Ley 25.326.</p>
+<div class="tw"><table><thead><tr><th scope="col">Dato</th><th scope="col">Cuánto lo guardamos</th></tr></thead><tbody><tr><td data-l="Dato">Evaluación del sitio</td><td data-l="Cuánto lo guardamos">No se guarda</td></tr><tr><td data-l="Dato">Ficha de WhatsApp (mensajes, resumen, servicio de interés), si no llegamos a trabajar juntos</td><td data-l="Cuánto lo guardamos">Hasta 12 meses desde el último mensaje</td></tr><tr><td data-l="Dato">Mail y datos de la llamada agendada, si no contratás</td><td data-l="Cuánto lo guardamos">El mismo plazo que la ficha de WhatsApp</td></tr><tr><td data-l="Dato">Datos de prospección (Google Maps)</td><td data-l="Cuánto lo guardamos">Hasta 12 meses desde el último contacto sin respuesta. Si pedís la baja, se borran dentro de los 5 días hábiles</td></tr><tr><td data-l="Dato">Número en la lista de no contactar</td><td data-l="Cuánto lo guardamos">Mientras hagamos prospección, para cumplir tu pedido de baja</td></tr><tr><td data-l="Dato">Contrato, facturas y pagos</td><td data-l="Cuánto lo guardamos">Diez años, como exige el art. 328 del Código Civil y Comercial</td></tr><tr><td data-l="Dato">Credenciales y accesos de clientes</td><td data-l="Cuánto lo guardamos">Mientras dure el servicio. Al terminar los borramos y te pedimos que los revoques o cambies</td></tr><tr><td data-l="Dato">Contenidos, archivos de Drive, historial de soporte y métricas</td><td data-l="Cuánto lo guardamos">Mientras dure el servicio. Al terminar te los devolvemos si los pedís y los borramos dentro de los 15 días</td></tr><tr><td data-l="Dato">Datos de los clientes de nuestros clientes (sección 7)</td><td data-l="Cuánto lo guardamos">Mientras dure el servicio. Al terminar los exportamos para el negocio y los borramos en el mismo plazo que la fila anterior</td></tr></tbody></table></div>
+<h3>Cómo borramos</h3>
+<ul><li>Borramos las fichas en Notion, las filas en Airtable y Google Sheets, las notas de LRN-OS y la carpeta de Drive del cliente.</li><li>Las credenciales se borran del almacén cifrado de n8n y las conexiones a tus cuentas se desactivan.</li><li>Los proveedores de la sección 8 borran lo que les mandamos según sus propios plazos.</li><li>Si pedís la supresión, te confirmamos por escrito cuándo quedó hecha.</li></ul>
+</section>
+<section id="s10" aria-labelledby="h10">
+<h2 id="h10"><span class="n" aria-hidden="true">10</span>Tus derechos y cómo ejercerlos</h2>
+<p>Tenés derecho a:</p>
+<ul><li><strong>Acceso:</strong> saber qué datos tuyos tenemos, de dónde salieron, para qué los usamos y a quién se los pasamos.</li><li><strong>Rectificación y actualización:</strong> corregir lo que esté mal o desactualizado.</li><li><strong>Supresión:</strong> pedir que borremos tus datos, salvo los que la ley nos obliga a guardar (facturas, por ejemplo).</li><li><strong>Baja de la prospección:</strong> pedir que no te contactemos más (sección 5).</li><li><strong>Retirar tu consentimiento</strong> cuando quieras.</li></ul>
+<h3>Cómo pedirlo</h3>
+<ol><li>Escribinos a lrn.tomass@gmail.com con el asunto "Datos personales", o por WhatsApp al 11 3093-6305.</li><li>Contanos qué querés hacer y dejanos un dato para confirmar que sos vos (por ejemplo, el número o el mail con el que nos contactaste). Si nos lo pide otra persona por vos, necesitamos que acredite que te representa.</li><li>Te respondemos en estos plazos, contados desde que recibimos el pedido:</li></ol>
+<div class="tw"><table><thead><tr><th scope="col">Pedido</th><th scope="col">Plazo</th><th scope="col">Norma</th></tr></thead><tbody><tr><td data-l="Pedido">Acceso</td><td data-l="Plazo">10 días corridos</td><td data-l="Norma">Art. 14, inc. 2</td></tr><tr><td data-l="Pedido">Rectificación, actualización o supresión</td><td data-l="Plazo">5 días hábiles</td><td data-l="Norma">Art. 16, inc. 2</td></tr><tr><td data-l="Pedido">Baja de la prospección</td><td data-l="Plazo">5 días hábiles</td><td data-l="Norma">Art. 27, inc. 3</td></tr></tbody></table></div>
+<p>Todos los pedidos son gratis. El acceso es gratuito a intervalos no inferiores a seis meses, salvo que acredites un interés legítimo. Si no podemos hacer lo que pedís (por ejemplo, borrar una factura), te decimos por qué por escrito dentro del mismo plazo.</p>
+<p>Si no te respondemos a tiempo o la respuesta no te alcanza, podés reclamar ante la Agencia de Acceso a la Información Pública (AAIP) en <a class="u" href="https://www.argentina.gob.ar/aaip" target="_blank" rel="noopener">argentina.gob.ar/aaip</a>.</p>
+<blockquote><p>El titular de los datos personales tiene la facultad de ejercer el derecho de acceso a los mismos en forma gratuita a intervalos no inferiores a seis meses, salvo que se acredite un interés legítimo al efecto conforme lo establecido en el artículo 14, inciso 3 de la Ley N° 25.326. La Agencia de Acceso a la Información Pública, en su carácter de Órgano de Control de la Ley N° 25.326, tiene la atribución de atender las denuncias y reclamos que interpongan quienes resulten afectados en sus derechos por incumplimiento de las normas vigentes en materia de protección de datos personales.</p></blockquote>
+</section>
+<section id="s11" aria-labelledby="h11">
+<h2 id="h11"><span class="n" aria-hidden="true">11</span>Seguridad</h2>
+<ul><li>Las credenciales de clientes se guardan cifradas en n8n.</li><li>Las cuentas donde guardamos datos tienen contraseña y solo entran las personas de LRN que trabajan en cada proyecto.</li><li>Nos conectamos a las herramientas de cada cliente con los permisos mínimos que hacen falta, y el cliente puede revocar ese acceso cuando quiera.</li><li>Si detectamos un incidente que afecte tus datos, te avisamos, te contamos qué pasó y qué hicimos.</li></ul>
+</section>
+<section id="s12" aria-labelledby="h12">
+<h2 id="h12"><span class="n" aria-hidden="true">12</span>Cookies y analítica</h2>
+<p>El sitio no usa cookies propias, ni herramientas de analítica, ni píxeles de seguimiento: no medimos visitas ni armamos perfiles de quién entra. Lo único de terceros que carga es Google Fonts y, en la sección Agenda, el calendario de Cal.com: los dos reciben tu IP y datos de tu navegador, y Cal.com puede usar las cookies técnicas que necesita para que funcione la reserva.</p>
+<p>Si en algún momento sumamos analítica o cookies, lo vamos a decir acá antes de activarlas.</p>
+</section>
+<section id="s13" aria-labelledby="h13">
+<h2 id="h13"><span class="n" aria-hidden="true">13</span>Menores de edad</h2>
+<p>LRN trabaja con negocios. No buscamos datos de menores de 18 años ni se los pedimos a sabiendas. Si creés que un menor nos pasó sus datos, avisanos y los borramos.</p>
+</section>
+<section id="s14" aria-labelledby="h14">
+<h2 id="h14"><span class="n" aria-hidden="true">14</span>Cambios en esta política</h2>
+<p>Si cambia lo que hacemos con tus datos, actualizamos este texto y la fecha de arriba. Si el cambio es importante (por ejemplo, un proveedor nuevo o un uso nuevo de tus datos), lo vas a ver marcado al principio de esta página y, si sos cliente, te avisamos por WhatsApp o por mail.</p>
+<p><strong>Qué cambió el 24 de noviembre de 2026:</strong></p>
+<ul><li>La atención por WhatsApp ahora la hace un único agente que conversa con vos y le pasa la charla a una persona cuando hace falta. Ya no te hacemos tres preguntas fijas ni te ponemos puntaje (sección 6).</li><li>Las conversaciones se guardan en Notion y no en Google Sheets (sección 7).</li><li>Pasamos a usar solo la API oficial de WhatsApp de Meta; ya no usamos Evolution API.</li><li>Sacamos la búsqueda automática en buscadores y el agente de soporte para clientes, que ya no funcionan.</li><li>Sumamos Notion y n8n como proveedores y detallamos cómo se respaldan las transferencias a Estados Unidos (sección 8).</li><li>Pusimos plazos de conservación para cada dato, incluida la ficha de WhatsApp (sección 9).</li><li>Sumamos DeepSeek, OpenRouter y TypeSafe (Jev) a la lista de proveedores y transferencias internacionales (sección 8).</li></ul>
+<p>Última actualización: 24 de noviembre de 2026.</p>
+</section>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <p class="w">© 2026 LRN · <a class="u" href="/">Inicio</a> · <a class="u" href="/2026-11-24_Web_Privacidad_v13.html">Privacidad</a> · <a class="u" href="https://wa.me/5491130936305" target="_blank" rel="noopener">WhatsApp 11 3093-6305</a> · <a class="u" href="https://wa.me/5491130872408" target="_blank" rel="noopener">WhatsApp 11 3087-2408</a> · <a class="u" href="mailto:lrn.tomass@gmail.com">lrn.tomass@gmail.com</a> · Argentina · Trabajo remoto</p>
+</footer>
+
+<script>
+(function(){
+  var t=document.getElementById('toc');
+  if(t&&window.matchMedia('(max-width:900px)').matches)t.removeAttribute('open');
+  if(!('IntersectionObserver' in window))return;
+  var links={};document.querySelectorAll('.toc a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){Object.values(links).forEach(function(a){a.removeAttribute('aria-current')});
+      var a=links[e.target.id];if(a)a.setAttribute('aria-current','true')}})},{rootMargin:'-80px 0px -70% 0px'});
+  document.querySelectorAll('.prose section').forEach(function(s){io.observe(s)});
+})();
+</script>
+</body>
+</html>
