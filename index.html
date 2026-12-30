@@ -87,7 +87,8 @@ h3{font:600 19px/1.35 var(--serif);color:var(--ink)}
 .prog{position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--sand);transform:scaleX(0);transform-origin:0 50%}
 .nav ul{display:flex;gap:24px;font:400 var(--t-mono)/1 var(--mono)}
 .nav a{position:relative;color:var(--ink-2);text-decoration:none}
-.nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:1px;background:var(--sand);transform:scaleX(0);transform-origin:100% 50%;transition:transform .35s var(--e)}
+.nav ul a,.nav .logo{display:inline-flex;align-items:center;min-height:44px}
+.nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:11px;height:1px;background:var(--sand);transform:scaleX(0);transform-origin:100% 50%;transition:transform .35s var(--e)}
 .nav ul a:hover::after{transform:scaleX(1);transform-origin:0 50%}
 .nav a:hover{color:var(--ink)}
 @supports (animation-timeline:scroll()){
@@ -274,7 +275,7 @@ details[open] summary .res::after{transform:rotate(45deg);color:var(--sand-ink)}
 .live{display:inline-flex;align-items:center;gap:8px;padding:5px 10px;border:1px solid var(--line-2);border-radius:999px;color:var(--ink-2);font-size:12px}
 .live i{width:6px;height:6px;border-radius:50%;background:var(--crimson);animation:pulse 2.4s ease-in-out infinite}
 @keyframes pulse{50%{opacity:.25}}
-.tbl{border:1px solid var(--line-2);border-radius:8px;overflow:hidden}
+.tbl{border:1px solid var(--line-2);border-radius:8px;overflow-x:auto}
 .mock table{width:100%;border-collapse:collapse}
 .mock th,.mock td{text-align:left;padding:15px 18px;font-weight:400}
 .mock th{padding-top:11px;padding-bottom:11px;background:var(--bg);border-bottom:1px solid var(--line-2);color:var(--ink-3);font-size:12px;letter-spacing:.04em}
@@ -368,8 +369,11 @@ details[open] summary .res::after{transform:rotate(45deg);color:var(--sand-ink)}
 .quiz-note{margin-top:16px;font-size:15px;color:var(--ink-3);max-width:60ch}
 
 /* Agenda: Cal.com embebido, en oscuro con los colores de LRN */
-.gcal{margin-top:40px;min-height:560px;border:1px solid var(--line-2);border-radius:var(--r);background:var(--surf);overflow:auto}
+.gcal{display:none;margin-top:40px;border:1px solid var(--line-2);border-radius:var(--r);background:var(--surf);overflow:auto}
+.agenda-m{margin-top:32px}
 .gcal-ft{margin-top:14px}
+.gcal-ft a{text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:5px 0;margin:-5px 0}
+@media (min-width:769px){.js .gcal{display:block;min-height:560px}.js .agenda-m{display:none}}
 
 /* Cierre */
 .end{text-align:center}
@@ -381,7 +385,8 @@ details[open] summary .res::after{transform:rotate(45deg);color:var(--sand-ink)}
 @keyframes blink{50%{opacity:0}}
 footer{border-top:1px solid var(--line)}
 footer p{padding:24px 0 32px;font:400 12px/1.8 var(--mono);color:var(--ink-3)}
-footer a{text-decoration:none}
+footer a{text-decoration:none;display:inline-block;padding:6px 0;margin:-6px 0}
+.hero .u,.end-a .mono{display:inline-block;padding:6px 0;margin:-6px 0}
 
 /* Movimiento */
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
@@ -484,17 +489,17 @@ footer a{text-decoration:none}
   <p class="lead a" style="--d:620">Agentes de IA que trabajan con y por vos.</p>
   <form class="composer a" style="--d:740" id="composer" action="https://wa.me/5491130936305" method="get" target="_blank">
     <label class="sr-only" for="composerIn">¿Qué tarea se repite en tu negocio?</label>
-    <input id="composerIn" name="text" type="text" placeholder="¿Qué tarea se repite en tu negocio?" autocomplete="off" maxlength="400" required>
+    <input id="composerIn" name="text" type="text" placeholder="¿Qué tarea se repite?" autocomplete="off" maxlength="400" required>
     <button type="submit" class="btn">Escribir</button>
   </form>
-  <p style="font-size:.8rem;opacity:.7;margin:.5rem 0 0">Al enviar, aceptás nuestra <a class="u" href="2026-11-24_Web_Privacidad_v13.html">Política de privacidad</a>.</p>
+  <p style="font-size:.8rem;opacity:.7;margin:.5rem 0 0">Al enviar, aceptás nuestra <a class="u" href="privacidad.html">Política de privacidad</a>.</p>
   <svg class="wave" viewBox="0 0 448 12" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6 Q28 0 56 6 T112 6 T168 6 T224 6 T280 6 T336 6 T392 6 T448 6 T504 6 T560 6" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>
   <ul class="stats a" style="--d:1050">
-    <li><b data-n="15,40">15–40</b> h/sem devueltas</li>
-    <li><b data-n="30,50" data-s=" %">30–50 %</b> menos costo administrativo</li>
-    <li><b data-n="1,3">1–3</b> semanas a la primera automatización</li>
+    <li><b>15–40</b> h/sem devueltas</li>
+    <li><b>30–50 %</b> menos costo administrativo</li>
+    <li><b>1–3</b> semanas a la primera automatización</li>
   </ul>
-  <p class="fine a" style="--d:1200">Promedios observados en clientes de LRN.</p>
+  <p class="fine a" style="--d:1200">Estimaciones según el volumen de cada negocio. La tuya la calculamos en el diagnóstico.</p>
 </section>
 <div class="ticker" aria-hidden="true"><div class="tk"><span>Responder consultas<i>hecho</i></span><span>Calificar leads<i>hecho</i></span><span>Tomar pedidos<i>hecho</i></span><span>Confirmar turnos<i>hecho</i></span><span>Pedir reseñas<i>hecho</i></span><span>Reclamar pagos<i>hecho</i></span><span>Cargar facturas<i>hecho</i></span><span>Armar reportes<i>hecho</i></span><span>Responder consultas<i>hecho</i></span><span>Calificar leads<i>hecho</i></span><span>Tomar pedidos<i>hecho</i></span><span>Confirmar turnos<i>hecho</i></span><span>Pedir reseñas<i>hecho</i></span><span>Reclamar pagos<i>hecho</i></span><span>Cargar facturas<i>hecho</i></span><span>Armar reportes<i>hecho</i></span></div></div>
 
@@ -509,36 +514,37 @@ footer a{text-decoration:none}
   <div class="rank">
     <p class="grp">Vender<span>Que ninguna consulta se enfríe</span></p>
     <details><summary class="row"><span class="n">01</span><h3>Agente de ventas por WhatsApp</h3><span class="res acc">8–14 h/sem</span></summary>
-      <p class="more">Contesta las consultas con la información de tu negocio, las 24 horas. Al que quiere comprar le hace las preguntas que harías vos, lo puntúa y le agenda la reunión con tu comercial. Lo que no sabe resolver lo pasa a una persona sin que el cliente lo note.</p></details>
+      <p class="more">Contesta las consultas con la información de tu negocio, las 24 horas. Al que quiere comprar le hace las preguntas que harías vos, lo puntúa y le agenda la reunión con tu comercial. Lo que no sabe resolver lo pasa a una persona en el mismo chat.</p></details>
     <details><summary class="row"><span class="n">02</span><h3>Pedidos por WhatsApp</h3><span class="res acc">5–8 h/sem</span></summary>
       <p class="more">Muestra tu catálogo, confirma precio y stock, arma el pedido y manda el link de pago de Mercado Pago. A vos te llega el pedido pagado y listo para preparar.</p></details>
     <p class="grp">Retener<span>Que el que compró vuelva</span></p>
     <details><summary class="row"><span class="n">03</span><h3>Turnos y recordatorios</h3><span class="res acc">3–5 h/sem</span></summary>
       <p class="more">Da turnos según tu agenda, manda el recordatorio el día anterior y reprograma si la persona no puede ir. Menos huecos en la agenda sin que nadie llame a nadie.</p></details>
     <details><summary class="row"><span class="n">04</span><h3>Post-venta y reactivación</h3><span class="res acc">2–4 h/sem</span></summary>
-      <p class="more">Después de cada venta pregunta cómo le fue al cliente y le pide la reseña en Google a todos los que contestan. Si tuvo un problema, te llega a vos primero. También le vuelve a escribir a quien consultó y no compró, y a quien hace meses que no vuelve.</p></details>
+      <p class="more">Después de cada venta pregunta cómo le fue al cliente y le pide la reseña en Google a todos los que contestan. Si alguien tuvo un problema, además te avisamos en el momento. También le vuelve a escribir a quien consultó y no compró, y a quien hace meses que no vuelve. Se suma a otra automatización.</p></details>
     <p class="grp">Administrar<span>Que la plata y los papeles se ordenen solos</span></p>
-    <details><summary class="row"><span class="n">05</span><h3>Cobranzas con recordatorios automáticos</h3><span class="res acc">Recupera 40–70 %</span></summary>
+    <details><summary class="row"><span class="n">05</span><h3>Cobranzas con recordatorios automáticos</h3><span class="res acc">Est. 40–70 %</span></summary>
       <p class="more">Detecta lo vencido y hace el seguimiento escalonado por WhatsApp y mail. Si cobrás con link de Mercado Pago, se corta solo cuando entra el pago; si es transferencia, lo marcás vos.</p></details>
-    <details><summary class="row"><span class="n">06</span><h3>Procesamiento de facturas y documentos</h3><span class="res acc">4–10 h/sem</span></summary>
-      <p class="more">Lee los comprobantes que entran, extrae los datos y los carga en una planilla, lista para revisar. Sin errores de tipeo.</p></details>
+    <details><summary class="row"><span class="n">06</span><h3>Procesamiento de facturas</h3><span class="res acc">4–10 h/sem</span></summary>
+      <p class="more">Lee las facturas que entran, extrae los datos y los carga en una planilla. Lo dudoso te llega para revisar.</p></details>
     <p class="grp">Medir<span>Saber cómo venís sin pedirlo</span></p>
     <details><summary class="row"><span class="n">07</span><h3>Reportes ejecutivos automáticos</h3><span class="res acc">Puntual, siempre</span></summary>
-      <p class="more">Junta tus ventas, tu stock y tus planillas y te arma las métricas que mirás para decidir, en tu mail o tu WhatsApp. Llegan el día 1, no cuando alguien encuentra el rato.</p></details>
+      <p class="more">Junta tus ventas, tu stock y tus planillas y te arma las métricas que mirás para decidir, en tu mail, con un aviso por WhatsApp. Llegan el día 1, no cuando alguien encuentra el rato. Se suma a otra automatización.</p></details>
   </div>
-  <p class="fine svc-note">Toda automatización incluye un reporte semanal con lo que hizo el sistema: qué consultas atendió, qué agendó, qué cobró. El 07 suma los números del resto de tu negocio.</p>
+  <p class="fine svc-note">Toda automatización incluye un reporte semanal con lo que hizo el sistema: qué consultas atendió, qué agendó, qué cobró. El 07 suma los números del resto de tu negocio. Las horas y los porcentajes son estimaciones por tipo de proceso, no resultados medidos.</p>
 </section>
 
 <section class="sec w rv day" id="jornada">
   <p class="tag"><b>02</b>La jornada</p>
   <h2>Un martes cualquiera, sin vos.</h2>
+  <p class="lead">Un ejemplo de cómo se ve un día con todo funcionando.</p>
   <ol class="rank">
     <li class="row"><span class="n">07:14</span><p class="t">Tres consultas contestadas antes del café.</p><span class="dat">2 resueltas · 1 derivada</span></li>
     <li class="row"><span class="n">08:30</span><p class="t">Los turnos de mañana, confirmados sin una llamada.</p><span class="dat">12 confirmados · 2 reprogramados</span></li>
     <li class="row"><span class="n">09:02</span><p class="t">Un prospecto se calificó y se agendó solo.</p><span class="dat">Puntaje 8/10 · Jue 11:00</span></li>
     <li class="row"><span class="n">11:30</span><p class="t">Diecisiete recordatorios que no mandó nadie.</p><span class="dat">17 enviados · 6 pagos</span></li>
     <li class="row"><span class="n">14:20</span><p class="t">Veintitrés facturas cargadas sin tipear una.</p><span class="dat">23 leídas · 1 para revisar</span></li>
-    <li class="row"><span class="n">16:10</span><p class="t">Cuatro reseñas nuevas en Google. Una queja te llegó a vos primero.</p><span class="dat">4 reseñas · 1 derivada</span></li>
+    <li class="row"><span class="n">16:10</span><p class="t">Cuatro reseñas nuevas en Google. De una queja, te avisamos en el momento.</p><span class="dat">4 reseñas · 1 derivada</span></li>
     <li class="row"><span class="n">18:00</span><p class="t">Once contactos nuevos. Cero cargados a mano.</p><span class="dat">11 nuevos · 0 a mano</span></li>
     <li class="row"><span class="n">23:40</span><p class="t">El reporte de la semana se escribe solo y te espera.</p><span class="dat">87% resueltas solas</span></li>
   </ol>
@@ -547,10 +553,10 @@ footer a{text-decoration:none}
     <div class="fl">
       <span class="ln" aria-hidden="true"><i></i></span>
       <ol>
-        <li><b aria-hidden="true">1</b><span>Vence una factura<small>Día 0</small></span></li>
-        <li><b aria-hidden="true">2</b><span>Recordatorio por WhatsApp<small>Día 1</small></span></li>
-        <li><b aria-hidden="true">3</b><span>Segundo aviso por mail<small>Día 5</small></span></li>
-        <li><b aria-hidden="true">4</b><span>Entra el pago<small>Se concilia solo</small></span></li>
+        <li><b aria-hidden="true">1</b><span>Vence una factura<small>Primer aviso, día&nbsp;0</small></span></li>
+        <li><b aria-hidden="true">2</b><span>Recordatorio por WhatsApp y mail<small>Día 3</small></span></li>
+        <li><b aria-hidden="true">3</b><span>Último aviso, más formal<small>Día 10</small></span></li>
+        <li><b aria-hidden="true">4</b><span>Entra el pago<small>Con Mercado Pago se marca solo</small></span></li>
         <li><b aria-hidden="true">5</b><span>Se corta la secuencia<small>Nadie más le escribe</small></span></li>
       </ol>
     </div>
@@ -593,14 +599,14 @@ footer a{text-decoration:none}
   <h2>Y ahora, tu CRM.</h2>
   <p class="lead">El sistema de clientes de tu negocio, configurado para tu forma de vender.</p>
   <div class="two">
-    <div><p class="once-t">Se paga una sola vez.</p><p>Sin abono mensual de software. Se entrega terminado y lo usás para siempre en tu negocio.</p></div>
+    <div><p class="once-t">El Base se paga una sola vez.</p><p>Queda instalado en tu PC y lo usás para siempre en tu negocio, sin abono. El Agéntico suma USD 20 por mes y se usa junto con una automatización.</p></div>
     <div>
-      <ul class="ticks"><li>Base: una app para tu PC, para una persona</li><li>Conectado: web y celular, con acceso privado por usuario para tu equipo</li><li>Con el Conectado y automatizaciones, los prospectos entran solos</li><li>Entrega en días, no en meses</li></ul>
+      <ul class="ticks"><li>Base: una app para tu PC, para una persona</li><li>Agéntico: web y celular, con acceso privado por usuario para tu equipo</li><li>Con el Agéntico y automatizaciones, los prospectos entran solos</li><li>Entrega en días, no en meses</li></ul>
       <a class="btn btn-2 crm-a" href="https://wa.me/5491130936305?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20el%20CRM%20a%20medida" target="_blank" rel="noopener">Quiero ver el CRM</a>
     </div>
   </div>
-  <div class="mock" role="img" aria-label="Ejemplo del CRM Conectado: tablero de oportunidades con cuatro contactos que entran solos">
-    <div class="win"><span class="dots"><i></i><i></i><i></i></span><span class="url">crm.tu-negocio.com.ar</span><span class="win-r">Conectado · 3 usuarios</span></div>
+  <div class="mock" role="img" aria-label="Ejemplo del CRM agéntico: tablero de oportunidades con cuatro contactos que entran solos">
+    <div class="win"><span class="dots"><i></i><i></i><i></i></span><span class="url">crm.tu-negocio.com.ar</span><span class="win-r">Agéntico · 3 usuarios</span></div>
     <div class="app">
       <ul class="side"><li class="co">Tu negocio</li><li class="on">Oportunidades</li><li>Contactos</li><li>Tareas</li><li>Equipo</li></ul>
       <div class="main">
@@ -630,11 +636,11 @@ footer a{text-decoration:none}
   <div class="tabs"><label for="t1">Automatización</label><label for="t2">Página web</label><label for="t3">CRM</label></div>
 
   <div class="pane p1">
-    <div class="price"><p class="tag">Implementación desde</p><p class="big"><span class="cur">USD</span><span class="num" data-v="600">600</span></p><p class="sub">+ USD 120/mes de operación y soporte</p></div>
+    <div class="price"><p class="tag">Implementación desde</p><p class="big"><span class="cur">USD</span><span class="num">200</span></p><p class="sub">+ USD 99/mes de operación y soporte</p></div>
     <ul class="rank">
-      <li class="row"><span class="n">01</span><span class="t">Inicial<span class="d">Un proceso</span></span><span class="res">USD 600 + 120/mes</span></li>
-      <li class="row"><span class="n">02</span><span class="t">Profesional<span class="pick">El más elegido</span><span class="d">Tres procesos, integrados entre sí</span></span><span class="res">USD 1.600 + 280/mes</span></li>
-      <li class="row"><span class="n">03</span><span class="t">Integral<span class="d">La operación entera, sobre una arquitectura</span></span><span class="res">USD 2.800 + 580/mes</span></li>
+      <li class="row"><span class="n">01</span><span class="t">Inicial<span class="d">Un proceso</span></span><span class="res">USD 200 + 99/mes</span></li>
+      <li class="row"><span class="n">02</span><span class="t">Profesional<span class="pick">El más elegido</span><span class="d">Tres procesos, integrados entre sí</span></span><span class="res">USD 300 + 250/mes</span></li>
+      <li class="row"><span class="n">03</span><span class="t">Integral<span class="d">La operación entera, sobre una arquitectura</span></span><span class="res">USD 325 + 300/mes</span></li>
     </ul>
     <p class="tag inc-h">Incluye siempre</p>
     <ul class="inc"><li>El consumo de los modelos de IA</li><li>Monitoreo continuo y aviso apenas algo se cae</li>
@@ -643,26 +649,26 @@ footer a{text-decoration:none}
   </div>
 
   <div class="pane p2">
-    <div class="price"><p class="tag">Diseño y publicación desde</p><p class="big"><span class="cur">USD</span><span class="num" data-v="50">50</span></p><p class="sub">+ USD 10/mes de hosting</p></div>
+    <div class="price"><p class="tag">Diseño y publicación desde</p><p class="big"><span class="cur">USD</span><span class="num">50</span></p><p class="sub">+ USD 10/mes de hosting</p></div>
     <ul class="rank">
       <li class="row"><span class="n">01</span><span class="t">Una página<span class="d">Presenta el negocio y manda al WhatsApp</span></span><span class="res">USD 50 + 10/mes</span></li>
       <li class="row"><span class="n">02</span><span class="t">Sitio completo<span class="pick">El más pedido</span><span class="d">Varias páginas, cuando una queda corta</span></span><span class="res">USD 100 + 20/mes</span></li>
       <li class="row"><span class="n">03</span><span class="t">Con catálogo<span class="d">Tus productos, con el pedido por WhatsApp</span></span><span class="res">USD 150 + 20/mes</span></li>
     </ul>
     <p class="tag inc-h">Incluye siempre</p>
-    <ul class="inc"><li>Diseño a medida sobre tu marca, sin plantilla</li><li>Pensada para el celular y para Google</li><li>Contacto y pedido directo por WhatsApp</li><li>Hosting, certificado SSL y tu dominio conectado</li><li>Dos actualizaciones por mes. Online en 1 a 3 días</li></ul>
+    <ul class="inc"><li>Diseño a medida sobre tu marca, sin plantilla</li><li>Pensada para el celular y para Google</li><li>Contacto y pedido directo por WhatsApp</li><li>Hosting, certificado SSL y tu dominio conectado</li><li>Dos rondas de revisión y 30 días de correcciones sin costo</li><li>Dos actualizaciones por mes. Online en 1 a 3 días</li></ul>
     <a class="btn btn-2" href="https://wa.me/5491130936305?text=Hola%2C%20quiero%20una%20p%C3%A1gina%20web" target="_blank" rel="noopener">Quiero mi página</a>
   </div>
 
   <div class="pane p3">
-    <div class="price"><p class="tag">Pago único desde</p><p class="big"><span class="cur">USD</span><span class="num" data-v="200">200</span></p><p class="sub">Sin abono mensual de software</p></div>
+    <div class="price"><p class="tag">Desde</p><p class="big"><span class="cur">USD</span><span class="num">100</span></p><p class="sub">El Base, pago único. El Agéntico suma USD&nbsp;20/mes</p></div>
     <ul class="rank">
-      <li class="row"><span class="n">01</span><span class="t">Base<span class="d">App para tu PC, para una persona. Los contactos los cargás vos</span></span><span class="res">USD 200 pago único</span></li>
-      <li class="row"><span class="n">02</span><span class="t">Conectado<span class="d">Web y celular, para tu equipo. Los contactos entran solos</span></span><span class="res">USD 320 pago único</span></li>
+      <li class="row"><span class="n">01</span><span class="t">Base<span class="d">App para tu PC, para una persona. Los contactos los cargás vos</span></span><span class="res">USD 100 pago único</span></li>
+      <li class="row"><span class="n">02</span><span class="t">Agéntico<span class="d">Web y celular, con agente de IA incluido. Los contactos entran solos</span></span><span class="res">USD 125 + 20/mes</span></li>
     </ul>
     <p class="tag inc-h">Incluye siempre</p>
     <ul class="inc"><li>Estados de seguimiento configurables</li><li>Tu logo y tus colores</li><li>Entrega en 5 a 10 días hábiles</li><li>Una semana de correcciones sin costo</li></ul>
-    <p class="tag inc-h">Solo en el Conectado</p>
+    <p class="tag inc-h">Solo en el Agéntico</p>
     <ul class="inc"><li>Acceso privado por usuario y contraseña, para tu equipo</li><li>Tu propia dirección web</li></ul>
     <a class="btn btn-2" href="https://wa.me/5491130936305?text=Hola%2C%20quiero%20el%20CRM" target="_blank" rel="noopener">Quiero el CRM</a>
   </div>
@@ -696,27 +702,27 @@ footer a{text-decoration:none}
       </tbody>
     </table></div>
     <div class="cmp c3 scroll"><table>
-      <thead><tr><th>Qué incluye</th><th>Base</th><th>Conectado</th></tr></thead>
+      <thead><tr><th>Qué incluye</th><th>Base</th><th>Agéntico</th></tr></thead>
       <tbody>
         <tr><th>Dónde funciona</th><td>Tu PC</td><td>Web y celular</td></tr>
         <tr><th>Instalación</th><td>La hacés vos, con un manual paso a paso</td><td>La hacemos nosotros</td></tr>
         <tr><th>Quién lo usa</th><td>Una persona</td><td>Tu equipo</td></tr>
-        <tr><th>Carga de contactos</th><td>Manual</td><td>Automática, en tiempo real</td></tr>
+        <tr><th>Carga de contactos</th><td>Manual o desde un CSV</td><td>Automática, en tiempo real</td></tr>
         <tr><th>Origen de cada contacto</th><td>—</td><td>Sí</td></tr>
         <tr><th>Backup en la nube</th><td>Sí, copia diaria a tu OneDrive o Google Drive, mientras la app esté abierta</td><td>Sí, copia diaria a tu OneDrive o Google Drive</td></tr>
-        <tr><th>Soporte de software</th><td>A pedido</td><td>Incluido</td></tr>
-        <tr><th>Actualizaciones</th><td>Incluidas mientras exista el producto</td><td>Incluidas mientras exista el producto</td></tr>
+        <tr><th>Soporte de software</th><td>A pedido</td><td>Incluido en el abono</td></tr>
+        <tr><th>Actualizaciones</th><td>Sin costo, cuando las publicamos</td><td>Sin costo, cuando las publicamos</td></tr>
         <tr><th>Entrega</th><td>5 a 10 días hábiles desde que recibimos logo, colores, etapas y campos</td><td>5 a 10 días hábiles desde que tenés tus cuentas abiertas y el dominio propagado; con la API oficial de Meta, depende de su verificación</td></tr>
-        <tr><th>Correcciones sin costo desde la entrega</th><td>1 semana</td><td>1 semana</td></tr>
-        <tr><th>Abono mensual de software</th><td>Ninguno</td><td>Ninguno</td></tr>
+        <tr><th>Semana de correcciones sin costo</th><td>Desde que confirmás que instalaste; si no confirmás, desde los 10 días de enviado el instalador</td><td>Desde la entrega</td></tr>
+        <tr><th>Abono mensual</th><td>Ninguno</td><td>USD 20</td></tr>
       </tbody>
     </table></div>
     <ol class="notes fine">
       <li>Valores en dólares, facturados en pesos al tipo de cambio oficial vendedor del Banco Nación del día de emisión. La automatización se abona 50% al inicio y 50% contra entrega; la página web y el CRM, completo al confirmar. El abono mensual, el día 1 de cada mes.</li>
       <li>Los plazos corren desde que recibimos los contenidos: textos, imágenes, logo y, si hay catálogo, los productos con precios y fotos. Toda propuesta vale 30 días. Sin permanencia: en los servicios con abono, la baja se avisa con 30 días de anticipación. Los datos, contactos y conversaciones quedan a nombre del cliente.</li>
-      <li>El CRM Conectado requiere tener contratada al menos una automatización de captación o calificación de prospectos. Mientras la mantengas contratada, lo usás para siempre. Si la dejás, te entregamos el backup completo y un CSV con tus contactos y oportunidades.</li>
-      <li>Si empezás con el Base y pasás al Conectado, pagás solo la diferencia (USD 120), más la automatización que ese plan requiere. Te pasamos tus datos y tu marca a mano, sin costo.</li>
-      <li>Después de la semana de correcciones, las modificaciones del CRM van por paquete y no vencen: 3 por USD 30, 6 por USD 50, 12 por USD 90. No incluye el costo de WhatsApp Business API, que Meta factura directo al cliente, ni las comisiones de pasarelas de pago, la compra del dominio ni la fotografía profesional. En el Conectado, si tu uso supera el plan gratuito de la base de datos o del servicio de mails, ese plan lo pagás vos, y el consumo de IA corre por tu cuenta. Los contactos que ya tengas en un archivo, los cargamos sin costo.</li>
+      <li>El CRM agéntico requiere tener contratada al menos una automatización de captación o calificación de prospectos, y su abono cubre el servidor. Los USD 125 de instalación incluyen el agente de IA y su configuración; los USD 20 por mes, la operación y el soporte del CRM. Podés usar el CRM mientras mantengas la automatización contratada. Si la dejás, te entregamos el backup completo y un CSV con tus contactos y oportunidades. No hay pase al Base. Si volvés a contratar una automatización, lo retomás sin pagar de nuevo la instalación.</li>
+      <li>Si empezás con el Base y pasás al Agéntico, pagás la diferencia (USD 25), más los USD 20 por mes y la automatización que ese plan requiere. Te pasamos tus datos y tu marca, sin costo.</li>
+      <li>Después de la semana de correcciones, las modificaciones del CRM van por paquete y no vencen: 3 por USD 30, 6 por USD 50, 12 por USD 90. No incluye el costo de WhatsApp Business API, que Meta factura directo al cliente, ni las comisiones de pasarelas de pago, la compra del dominio ni la fotografía profesional. En el Agéntico, si tu uso supera el plan gratuito de la base de datos o del servicio de mails, ese plan lo pagás vos, y el consumo de IA corre por tu cuenta. La carga inicial de los contactos que ya tengas en un archivo la hacemos sin costo.</li>
     </ol>
   </details>
 </section>
@@ -751,6 +757,7 @@ footer a{text-decoration:none}
   <h2>Elegí el día y el horario.</h2>
   <p class="lead">Quince minutos por videollamada para mapear los procesos que se repiten. Sin costo y sin venta. Elegí el horario y te llega la invitación con el link de la videollamada.</p>
   <div class="gcal" id="calInline"></div>
+  <div class="agenda-m"><a class="btn" id="calBtn" href="https://cal.com/tomaslaurna/diagnostico" target="_blank" rel="noopener">Elegir día y horario</a></div>
   <p class="fine gcal-ft">¿No carga? <a class="u" href="https://cal.com/tomaslaurna/diagnostico" target="_blank" rel="noopener">Abrí la agenda en otra pestaña</a> o <a class="u" href="https://wa.me/5491130936305?text=Hola%2C%20quiero%20agendar%20un%20diagn%C3%B3stico%20con%20LRN" target="_blank" rel="noopener">escribinos por WhatsApp</a>.</p>
 </section>
 
@@ -769,7 +776,7 @@ footer a{text-decoration:none}
 </main>
 
 <footer>
-  <p class="w">© 2026 LRN · <a class="u" href="https://wa.me/5491130936305" target="_blank" rel="noopener">WhatsApp 11 3093-6305</a> · <a class="u" href="mailto:lrn.tomass@gmail.com">lrn.tomass@gmail.com</a> · <a class="u" href="https://wa.me/5491130872408" target="_blank" rel="noopener">WhatsApp 11 3087-2408</a> · <a class="u" href="mailto:francogaido0@gmail.com">francogaido0@gmail.com</a> · Buenos Aires, Argentina · Atención remota en todo el país · <a class="u" href="2026-11-24_Web_Privacidad_v13.html">Política de privacidad</a></p>
+  <p class="w">© 2026 LRN · <a class="u" href="https://wa.me/5491130936305" target="_blank" rel="noopener">WhatsApp 11 3093-6305</a> · <a class="u" href="mailto:lrn.tomass@gmail.com">lrn.tomass@gmail.com</a> · <a class="u" href="https://wa.me/5491130872408" target="_blank" rel="noopener">WhatsApp 11 3087-2408</a> · <a class="u" href="mailto:francogaido0@gmail.com">francogaido0@gmail.com</a> · Buenos Aires, Argentina · Atención remota en todo el país · <a class="u" href="privacidad.html">Política de privacidad</a></p>
 </footer>
 
 <script type="application/ld+json">
@@ -784,7 +791,7 @@ footer a{text-decoration:none}
  "description": "Agencia argentina de automatización de procesos con inteligencia artificial: agentes de WhatsApp, cobranzas, turnos, reportes, páginas web y CRM a medida para PyMEs.",
  "email": "lrn.tomass@gmail.com",
  "telephone": "+54 9 11 3093-6305",
- "priceRange": "USD 50 - USD 2800",
+ "priceRange": "USD 50 - USD 325",
  "currenciesAccepted": "USD, ARS",
  "inLanguage": "es-AR",
  "address": {
@@ -873,7 +880,7 @@ footer a{text-decoration:none}
     "@type": "Offer",
     "itemOffered": {
      "@type": "Service",
-     "name": "Procesamiento de facturas y documentos"
+     "name": "Procesamiento de facturas"
     }
    },
    {
@@ -909,22 +916,6 @@ footer a{text-decoration:none}
 
   var live = !reduce && 'IntersectionObserver' in window;
 
-  /* Numeros que cuentan hasta su valor */
-  function countTo(el) {
-    var v = +el.getAttribute('data-v'), t0 = null;
-    function f(t) {
-      if (!t0) t0 = t;
-      var p = Math.min(1, (t - t0) / 750), e = 1 - Math.pow(1 - p, 3);
-      el.textContent = Math.round(v * e).toLocaleString('es-AR');
-      if (p < 1) requestAnimationFrame(f);
-    }
-    requestAnimationFrame(f);
-  }
-  function countPane() {
-    var r = document.querySelector('.tabs-in:checked'), n = r && document.querySelector('.p' + r.id.slice(1) + ' .num');
-    if (n) countTo(n);
-  }
-
   /* Etiquetas de seccion que se decodifican */
   function scramble(el) {
     var node = el.lastChild;
@@ -955,12 +946,9 @@ footer a{text-decoration:none}
         e.target.classList.add('in'); io.unobserve(e.target);
         var tag = e.target.querySelector(':scope > .tag');
         if (tag) scramble(tag);
-        if (e.target.id === 'precios') countPane();
       });
     }, { rootMargin: '0px 0px -8% 0px' });
     rv.forEach(function (el) { io.observe(el); });
-
-    document.querySelectorAll('.tabs-in').forEach(function (r) { r.addEventListener('change', countPane); });
 
     /* Un martes: se ilumina la fila que estas leyendo */
     var horas = new IntersectionObserver(function (es) {
@@ -980,20 +968,6 @@ footer a{text-decoration:none}
       } else { clearInterval(tm); tm = null; }
     }).observe(tb);
   } else rv.forEach(function (el) { el.classList.add('in'); });
-
-  /* Stats del hero: cuentan hasta el valor real (el HTML ya trae el final) */
-  if (!reduce) document.querySelectorAll('.stats b[data-n]').forEach(function (b) {
-    var n = b.getAttribute('data-n').split(','), s = b.getAttribute('data-s') || '', t0 = null;
-    function f(t) {
-      if (!t0) t0 = t;
-      var p = Math.min(1, (t - t0 - 1050) / 1100);
-      if (p < 0) { b.textContent = '0–0' + s; return requestAnimationFrame(f); }
-      var e = 1 - Math.pow(1 - p, 3);
-      b.textContent = Math.round(n[0] * e) + '–' + Math.round(n[1] * e) + s;
-      if (p < 1) requestAnimationFrame(f);
-    }
-    requestAnimationFrame(f);
-  });
 
   /* Placeholder del composer: escribe tareas que se repiten (copy del cuestionario) */
   var cIn = document.getElementById('composerIn');
@@ -1041,17 +1015,17 @@ footer a{text-decoration:none}
     turnos:    { n: '03', t: 'Turnos y recordatorios',
                  w: 'Da turnos según tu agenda, recuerda el día anterior y reprograma si alguien no puede ir.' },
     postventa: { n: '04', t: 'Post-venta y reactivación',
-                 w: 'Pide la reseña al cliente conforme y le vuelve a escribir a quien no compró o dejó de venir.' },
+                 w: 'Le pide la reseña a cada cliente que contesta y le vuelve a escribir a quien no compró o dejó de venir.' },
     cobranzas: { n: '05', t: 'Cobranzas con recordatorios automáticos',
                  w: 'Seguimiento escalonado de los pagos vencidos, por WhatsApp y mail, sin tocar el teléfono.' },
-    docs:      { n: '06', t: 'Procesamiento de facturas y documentos',
-                 w: 'Lee los comprobantes, extrae los datos y los carga en tus sistemas actuales.' },
+    docs:      { n: '06', t: 'Procesamiento de facturas',
+                 w: 'Lee los comprobantes, extrae los datos y los carga en una planilla.' },
     reportes:  { n: '07', t: 'Reportes ejecutivos automáticos',
                  w: 'Las métricas que mirás para decidir, armadas solas y puntuales.' },
     web:       { n: 'Web', t: 'Diseño y desarrollo de páginas web',
                  w: 'Un sitio a medida, rápido y pensado para el celular. Listo en días.' },
     crm:       { n: 'CRM', t: 'CRM a medida',
-                 w: 'Tu sistema de clientes, hecho para tu forma de vender. Pago único, sin abono mensual.' }
+                 w: 'Tu sistema de clientes, hecho para tu forma de vender. El Base se paga una sola vez, sin abono.' }
   };
 
   /* Servicios que cuentan como automatizacion para elegir el plan. */
@@ -1095,7 +1069,7 @@ footer a{text-decoration:none}
           r:{ postventa:'Volver a venderle a quien ya te compró sale mucho más barato que conseguir un cliente nuevo, y casi nadie lo hace de forma pareja.' } },
         { l:'Reclamar pagos y facturas vencidas', s:{ cobranzas:4 },
           r:{ cobranzas:'Reclamar pagos es incómodo y se posterga. Automatizado deja de depender de las ganas de nadie.' } },
-        { l:'Cargar facturas, remitos o datos a mano', s:{ docs:4 },
+        { l:'Cargar facturas a mano', s:{ docs:4 },
           r:{ docs:'La carga manual de comprobantes es lenta y se equivoca. Es el proceso con el retorno más medible.' } },
         { l:'Armar planillas y reportes para saber cómo venimos', s:{ reportes:4 },
           r:{ reportes:'Si armás los números a mano, llegan tarde y desactualizados. Automatizados llegan solos y puntuales.' } },
@@ -1291,9 +1265,9 @@ footer a{text-decoration:none}
   /* Planes de automatizacion: se elige por cantidad de procesos distintos
      a automatizar (dos opciones del mismo agente cuentan como uno). */
   var PLANES = [
-    { min:1, t:'Inicial',     p:'USD 600 + 120/mes',   d:'Un proceso automatizado, conectado hasta con 3 sistemas. En marcha en 1 semana.' },
-    { min:2, t:'Profesional', p:'USD 1.600 + 280/mes', d:'Tres procesos integrados entre sí, hasta 6 sistemas. En marcha en 2 semanas.' },
-    { min:5, t:'Integral',    p:'USD 2.800 + 580/mes', d:'La operación entera sobre una arquitectura unificada. En marcha en 3 semanas.' }
+    { min:1, t:'Inicial',     p:'USD 200 + 99/mes',   d:'Un proceso automatizado, conectado hasta con 3 sistemas. En marcha en 1 semana.' },
+    { min:2, t:'Profesional', p:'USD 300 + 250/mes', d:'Tres procesos integrados entre sí, hasta 6 sistemas. En marcha en 2 semanas.' },
+    { min:5, t:'Integral',    p:'USD 325 + 300/mes', d:'La operación entera sobre una arquitectura unificada. En marcha en 3 semanas.' }
   ];
 
   function problemas() {
@@ -1354,7 +1328,7 @@ footer a{text-decoration:none}
         return pt.opts[i] && !pt.opts[i].none;
       });
       p1.textContent = marcoAlgo
-        ? 'Lo que marcaste no pide una automatización: se ordena con un sistema propio de clientes, que se paga una vez y no tiene abono. Lo que sí te sirve hoy es esto:'
+        ? 'Lo que marcaste no pide una automatización: se ordena con un sistema propio de clientes. El CRM Base se paga una vez y no tiene abono. Lo que sí te sirve hoy es esto:'
         : top.length
         ? 'No marcaste ningún proceso que se te esté comiendo el tiempo, así que una automatización hoy no tendría dónde ahorrarte horas. Preferimos decírtelo antes de venderte algo que no vas a usar. Lo que sí te sirve hoy es esto:'
         : 'No marcaste ningún proceso que se te esté comiendo el tiempo, así que una automatización hoy no tendría dónde ahorrarte horas. Si igual querés charlarlo, en quince minutos te decimos dónde podría tener sentido.';
@@ -1471,11 +1445,73 @@ footer a{text-decoration:none}
 })();
 </script>
 <script>
-/* Agenda: Cal.com. Las reservas caen en Google Calendar y de ahi en Notion Calendar. */
-(function (C, A, L) { var p = function (a, ar) { a.q.push(ar); }; var d = C.document; C.Cal = C.Cal || function () { var cal = C.Cal; var ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { var api = function () { p(api, arguments); }; var namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
-Cal("init", "diagnostico", { origin: "https://app.cal.com" });
-Cal.ns.diagnostico("inline", { elementOrSelector: "#calInline", calLink: "tomaslaurna/diagnostico", config: { layout: "month_view", theme: "dark" } });
-Cal.ns.diagnostico("ui", { theme: "dark", layout: "month_view", hideEventTypeDetails: false, cssVarsPerTheme: { dark: {"cal-brand": "#B38F6F", "cal-brand-emphasis": "#C9A582", "cal-brand-text": "#141210", "cal-bg": "#1B1917", "cal-bg-emphasis": "#282521", "cal-bg-subtle": "#23201C", "cal-bg-muted": "#1B1917", "cal-border": "#34302B", "cal-border-subtle": "#23201C", "cal-border-emphasis": "#8F8A7E", "cal-text": "#C2BDAE", "cal-text-emphasis": "#F7F2E5", "cal-text-subtle": "#8F8A7E", "cal-text-muted": "#8F8A7E"} } });
+/* Agenda: Cal.com. Las reservas caen en Google Calendar y de ahi en Notion Calendar.
+   Desde 769 px el calendario va embebido. En celular no se carga nada de Cal.com hasta que se toca el boton:
+   ahi se pide embed.js y se abre en ventana emergente. Si no carga, el boton abre el link (es un <a>). */
+(function () {
+  var NS = 'diagnostico', LINK = 'tomaslaurna/diagnostico', SRC = 'https://app.cal.com/embed/embed.js';
+  var UI = { theme: "dark", layout: "month_view", hideEventTypeDetails: false, cssVarsPerTheme: { dark: {"cal-brand": "#B38F6F", "cal-brand-emphasis": "#C9A582", "cal-brand-text": "#141210", "cal-bg": "#1B1917", "cal-bg-emphasis": "#282521", "cal-bg-subtle": "#23201C", "cal-bg-muted": "#1B1917", "cal-border": "#34302B", "cal-border-subtle": "#23201C", "cal-border-emphasis": "#8F8A7E", "cal-text": "#C2BDAE", "cal-text-emphasis": "#F7F2E5", "cal-text-subtle": "#8F8A7E", "cal-text-muted": "#8F8A7E"} } };
+  var booted = false, failed = false, inlined = false, locked = false, uiSent = false, sc = null;
+
+  /* "ui" una sola vez: si se repite, Cal.com rearma la ventana y aparece una segunda */
+  function ui() { if (uiSent) return; uiSent = true; Cal.ns[NS]("ui", UI); }
+
+  function boot() {
+    if (booted) return; booted = true;
+    (function (C, A, L) { var p = function (a, ar) { a.q.push(ar); }; var d = C.document; C.Cal = C.Cal || function () { var cal = C.Cal; var ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { var api = function () { p(api, arguments); }; var namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, SRC, "init");
+    Cal("init", NS, { origin: "https://app.cal.com" });
+    sc = document.head.querySelector('script[src="' + SRC + '"]');
+    if (sc) {
+      sc.addEventListener('error', function () { failed = true; });
+    }
+  }
+
+  /* >= 769 px: calendario embebido, como siempre. Tambien si la ventana se agranda despues. */
+  var wide = window.matchMedia ? matchMedia('(min-width: 769px)') : null;
+  function inline() {
+    if (inlined || !wide || !wide.matches) return;
+    inlined = true; boot();
+    Cal.ns[NS]("inline", { elementOrSelector: "#calInline", calLink: LINK, config: { layout: "month_view", theme: "dark" } });
+    ui();
+  }
+  inline();
+  if (wide) { if (wide.addEventListener) wide.addEventListener('change', inline); else if (wide.addListener) wide.addListener(inline); }
+
+  /* Celular: ventana emergente al tocar */
+  var btn = document.getElementById('calBtn');
+  if (!btn) return;
+  var label = btn.textContent;
+  function reset() { btn.textContent = label; btn.removeAttribute('aria-busy'); locked = false; }
+  function go() { reset(); location.href = btn.href; }
+  btn.addEventListener('click', function (e) {
+    if (e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    if (locked) return;
+    var boxes = document.querySelectorAll('cal-modal-box');
+    for (var i = 0; i < boxes.length; i++) if (boxes[i].style.visibility === 'visible') return; /* ya esta abierta */
+    locked = true;
+    /* Cal.com arma una ventana nueva en cada llamada a "modal": se saca la vieja (cerrada) para no acumular */
+    for (var j = 0; j < boxes.length; j++) boxes[j].parentNode.removeChild(boxes[j]);
+    boot();
+    if (failed) { go(); return; }
+    btn.textContent = 'Abriendo…'; btn.setAttribute('aria-busy', 'true');
+    ui();
+    Cal.ns[NS]("modal", { calLink: LINK, config: { layout: "month_view", theme: "dark" } });
+    var t0 = Date.now();
+    (function wait() {
+      if (failed) return go();
+      var m = document.querySelector('cal-modal-box');
+      if (m) { done(m); return; }
+      if (Date.now() - t0 > 6000) return go();
+      setTimeout(wait, 100);
+    })();
+    function done(m) {
+      setTimeout(reset, 600);
+      /* La ventana abrio pero los horarios no llegan: se va a la pagina de Cal.com */
+      setTimeout(function () { if (m.isConnected && m.style.visibility === 'visible' && m.getAttribute('state') === 'loading') go(); }, 10000);
+    }
+  });
+})();
 </script>
 <script>
 (function () {
