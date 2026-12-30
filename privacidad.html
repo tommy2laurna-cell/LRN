@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://lrn.com.ar/privacidad.html">
 <meta property="og:title" content="Política de privacidad · LRN">
 <meta property="og:description" content="Qué datos usa LRN, para qué, con quién los compartimos y cómo ejercer tus derechos.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141210'/%3E%3Crect x='12' y='14' width='4' height='36' fill='%23B38F6F'/%3E%3Crect x='16' y='46' width='16' height='4' fill='%23B38F6F'/%3E%3Crect x='42' y='14' width='4' height='36' fill='%23710014'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64'%3E%3Crect width='64' height='64' rx='12' fill='%23141210'/%3E%3Cpath d='M10 15H37L29 29H10Z' fill='%23F7F2E5'/%3E%3Cpath d='M43 15H54V29H35Z' fill='%23B38F6F'/%3E%3Cpath d='M24 35H54V49H16Z' fill='%238E1730'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -46,9 +46,10 @@ a{color:inherit}
 /* Nav (igual que v10) */
 .nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .nav .w{display:flex;align-items:center;justify-content:space-between;height:56px}
-.logo{display:inline-flex;align-items:center;gap:7px;font:700 15px/1 var(--mono);letter-spacing:.06em;color:var(--ink);text-decoration:none}
-.logo i{width:6px;height:6px;background:var(--crimson);transition:background .3s,transform .4s var(--e)}
-.logo:hover i{background:var(--sand);transform:scale(1.6)}
+.logo{display:inline-flex;align-items:center;text-decoration:none}
+.logo svg{display:block;flex:none}
+@media (max-width:480px){.logo svg{width:66px;height:20px}}
+@media (max-width:379px){.logo{width:20px;overflow:hidden}} /* solo el simbolo */
 .nav ul{display:flex;gap:24px;font:400 var(--t-mono)/1 var(--mono)}
 .nav a{position:relative;color:var(--ink-2);text-decoration:none}
 .nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:1px;background:var(--sand);transform:scaleX(0);transform-origin:100% 50%;transition:transform .35s var(--e)}
@@ -131,6 +132,9 @@ footer a{text-decoration:none}
   footer p{line-height:2}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* Menu en celular: sin «Servicios» hasta 480 px, para que entren la marca y los links */
+@media (max-width:480px){.nav ul{gap:16px}.nav li:first-child{display:none}}
+@media (max-width:359px){.nav ul{gap:9px;font-size:11.5px}}
 </style>
 </head>
 <body>
@@ -138,7 +142,7 @@ footer a{text-decoration:none}
 
 <nav class="nav" aria-label="Principal">
   <div class="w">
-    <a href="/" class="logo" aria-label="LRN, inicio">LRN<i aria-hidden="true"></i></a>
+    <a href="/" class="logo" aria-label="LRN, inicio"><svg viewBox="0 0 118 36" width="79" height="24" aria-hidden="true"><path d="M2 6H22L16 15.5H2Z" fill="#F7F2E5"/><path d="M26.5 6H34V15.5H20.5Z" fill="#B38F6F"/><path d="M12 19.5H34V29H6Z" fill="#8E1730"/><g fill="#F7F2E5"><path d="M46 8H49.8V24.4H61V28H46Z"/><path fill-rule="evenodd" d="M69 8H79.5C83.4 8 85.8 10.2 85.8 13.8C85.8 16.6 84.1 18.6 81.3 19.3L86.4 28H82L77.4 19.8H72.8V28H69ZM72.8 11.4V16.4H78.9C80.8 16.4 82 15.4 82 13.9C82 12.4 80.8 11.4 78.9 11.4Z"/><path d="M95 8H99.2L109.2 21.6V8H113V28H108.8L98.8 14.4V28H95Z"/></g></svg></a>
     <ul>
       <li><a href="/#servicios">Servicios</a></li>
       <li><a href="/#precios">Precios</a></li>
